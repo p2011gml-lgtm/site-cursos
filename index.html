@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Cursos online de emagrecimento, criação de sites, finanças, beleza e muito mais. Aprenda no seu ritmo, direto do celular.">
+<title>Aprenda+ | Cursos online para mudar de vida</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand marca" href="#inicio">Aprenda+</a>
+    <nav><a href="#categorias">Categorias</a><a href="#catalogo">Cursos</a><a href="#como">Como funciona</a><a href="#faq">Dúvidas</a></nav>
+    <a class="btn sm" href="#catalogo">Ver cursos</a>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Cursos online</p>
+      <h1>Aprenda uma nova habilidade e mude a sua história</h1>
+      <p class="lead">Mais de <b id="nCursos">50</b> cursos em <b id="nCats">13</b> áreas. Estude no seu ritmo, pelo celular ou computador, e comece hoje.</p>
+      <form class="busca" id="heroForm" role="search">
+        <input id="heroQ" type="search" placeholder="O que você quer aprender? Ex: emagrecer, criar sites" aria-label="Buscar cursos" autocomplete="off">
+        <button class="btn" type="submit">Buscar</button>
+      </form>
+      <div class="chips" id="heroChips" aria-label="Áreas populares"></div>
+    </div>
+  </section>
+
+  <section class="faixa"><div class="wrap itens">
+    <div><b>Acesso pelo celular</b><span>Estude onde e quando quiser</span></div>
+    <div><b>Pague do seu jeito</b><span>Pix, cartão ou boleto</span></div>
+    <div><b>Garantia de 7 dias</b><span>Compra sem risco</span></div>
+    <div><b>Para todos os níveis</b><span>Do zero ao avançado</span></div>
+  </div></section>
+
+  <section id="categorias" class="bloco">
+    <div class="wrap"><h2>Explore por área</h2><p class="sub">Escolha uma categoria e veja os cursos disponíveis.</p>
+    <div class="cats" id="cats"></div></div>
+  </section>
+
+  <section class="bloco alt">
+    <div class="wrap"><h2>Cursos em destaque</h2><p class="sub">Os mais procurados para começar agora.</p></div>
+    <div class="trilho" id="destaques"></div>
+  </section>
+
+  <section id="catalogo" class="bloco">
+    <div class="wrap">
+      <h2>Todos os cursos</h2>
+      <div class="filtros">
+        <input id="q" type="search" placeholder="Buscar por nome do curso" aria-label="Buscar por nome" autocomplete="off">
+        <select id="fCat" aria-label="Categoria"></select>
+        <select id="fNivel" aria-label="Nível"><option value="-1">Todos os níveis</option><option value="0">Iniciante</option><option value="1">Intermediário</option><option value="2">Avançado</option></select>
+        <select id="fOrd" aria-label="Ordenar"><option value="0">Relevância</option><option value="1">Menor preço</option><option value="2">Maior preço</option><option value="3">A a Z</option></select>
+      </div>
+      <p class="cont" id="cont" aria-live="polite"></p>
+      <div class="grade" id="lista"></div>
+      <div class="mais"><button class="btn out" id="mais" type="button">Ver mais cursos</button></div>
+    </div>
+  </section>
+
+  <section id="como" class="bloco alt">
+    <div class="wrap"><h2>Como funciona</h2><p class="sub">Em poucos passos você já está estudando.</p>
+    <div class="passos">
+      <div><em>1</em><h3>Escolha o curso</h3><p>Use a busca ou navegue pelas categorias até achar o que combina com você.</p></div>
+      <div><em>2</em><h3>Faça a inscrição</h3><p>Clique em “Quero este curso” e finalize em um ambiente de pagamento seguro.</p></div>
+      <div><em>3</em><h3>Comece a estudar</h3><p>Receba o acesso por e-mail e assista no seu ritmo, quantas vezes quiser.</p></div>
+    </div></div>
+  </section>
+
+  <section class="bloco">
+    <div class="wrap"><h2>Por que estudar aqui</h2>
+    <div class="vant">
+      <div><h3>Conteúdo direto ao ponto</h3><p>Aulas objetivas, pensadas para você aplicar logo.</p></div>
+      <div><h3>No seu ritmo</h3><p>Sem horário fixo. Pause, volte e reveja quando precisar.</p></div>
+      <div><h3>Funciona em qualquer tela</h3><p>Assista no celular, tablet ou computador.</p></div>
+      <div><h3>Pagamento seguro</h3><p>Compra feita em plataforma reconhecida, com garantia.</p></div>
+      <div><h3>Cursos para vários objetivos</h3><p>Saúde, negócios, tecnologia, beleza, finanças e mais.</p></div>
+      <div><h3>Novos cursos sempre</h3><p>O catálogo cresce e você acompanha as novidades.</p></div>
+    </div></div>
+  </section>
+
+  <section id="faq" class="bloco alt">
+    <div class="wrap estreito"><h2>Dúvidas frequentes</h2>
+      <details><summary>Como recebo o acesso ao curso?</summary><p>Depois da confirmação do pagamento, você recebe o acesso no e-mail informado na compra.</p></details>
+      <details><summary>Quais formas de pagamento posso usar?</summary><p>O pagamento é feito no ambiente seguro da plataforma, com opções como Pix, cartão de crédito e boleto.</p></details>
+      <details><summary>Por quanto tempo tenho acesso?</summary><p>O prazo de acesso aparece na página de cada curso, antes da compra.</p></details>
+      <details><summary>Posso pedir reembolso?</summary><p>Sim. Você tem 7 dias de garantia a partir da compra para pedir o reembolso.</p></details>
+      <details><summary>Preciso ter experiência para começar?</summary><p>Não. Cada curso mostra o nível indicado, e há opções para quem está começando do zero.</p></details>
+      <details><summary>Vão lançar novos cursos?</summary><p>Sim, o catálogo está sempre crescendo. Volte para conferir as novidades.</p></details>
+    </div>
+  </section>
+
+  <section class="final"><div class="wrap">
+    <h2>Pronto para começar?</h2>
+    <p>Escolha seu curso hoje e dê o primeiro passo.</p>
+    <a class="btn claro" href="#catalogo">Ver todos os cursos</a>
+    <a class="btn out claro" id="zap" href="#" hidden target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap rod">
+    <div><b class="marca">Aprenda+</b><p>Cursos online para você aprender no seu ritmo.</p></div>
+    <div><b>Categorias</b><ul id="rodCats"></ul></div>
+    <div><b>Navegação</b><ul><li><a href="#catalogo">Cursos</a></li><li><a href="#como">Como funciona</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
+  </div>
+  <p class="copy">© <span id="ano"></span> <span class="marca">Aprenda+</span>. Todos os direitos reservados.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
